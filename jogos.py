@@ -1,5 +1,6 @@
 import forca
 import adivinhacao
+-- Comentarios --
 def escolhe_jogo():
     print("********************************")
     print("Escolha o seu jogo")
